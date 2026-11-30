@@ -1,0 +1,20 @@
+[project]
+name = "h2g"
+version = "0.1.0"
+
+dependencies=[
+    "transformers",
+    "trimesh",
+    "viser",
+    "torch",
+    "scikit-learn",
+    "torchtyping",
+    "segment_anything",
+]
+
+[tool.setuptools.packages.find]
+include = ["h2g"]
+
+[project.entry-points.'nerfstudio.method_configs']
+h2g-rgb = 'h2g.h2g_config:h2g_rgb_method'
+h2g = 'h2g.h2g_config:h2g_method'
