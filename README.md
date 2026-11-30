@@ -4,7 +4,7 @@
 
 Korea University, Korea Institute of Science and Technology
 
-[[Paper (arXiv:2605.11967)]](https://arxiv.org/abs/2605.11967)
+[![arXiv](https://img.shields.io/badge/arXiv-2605.11967-b31b1b.svg)](https://arxiv.org/abs/2605.11967)
 
 Official training code for H2G, a hyperbolic affinity field for hierarchical 3D grouping.
 H2G is implemented as a [nerfstudio](https://docs.nerf.studio/) method.
