@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Weights and third-party code obtained separately (see README)
+models/
+dinov3/
+
+# Training outputs and hierarchy caches
+outputs/
+
+# Local material that is not part of the release
+docs/
+
+# Editors and tools
+.vscode/
